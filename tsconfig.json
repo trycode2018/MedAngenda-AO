@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./public/build",
+    "rootDir": "./resources/ts"
+  },
+  "include": ["resources/ts/**/*.ts", "resources/ts/**/*.d.ts"],
+  "exclude": ["node_modules"]
+}
+
