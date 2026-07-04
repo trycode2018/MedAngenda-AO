@@ -1,0 +1,248 @@
+# MedAgenda AO
+
+Sistema moderno de gestão hospitalar desenvolvido com Laravel 12, PHP 8.3+, MySQL, TypeScript e TailwindCSS.
+
+## Funcionalidades
+
+* Gestão de Pacientes
+* Gestão de Médicos
+* Gestão de Especialidades
+* Agendamento de Consultas
+* Reagendamento
+* Cancelamento
+* Dashboard Administrativo
+* Histórico de Consultas
+* Notificações
+* Relatórios
+
+## Tecnologias
+
+### Backend
+
+* PHP 8.3+
+* Laravel 12
+* MySQL 8+
+* Eloquent ORM
+* Laravel Migrations
+* Laravel Seeders
+
+### Frontend
+
+* TypeScript
+* Vite
+* TailwindCSS
+* Alpine.js
+* Axios
+* Chart.js
+* SweetAlert2
+* Notyf
+
+## Requisitos
+
+* PHP 8.3+
+* Composer
+* Node.js LTS
+* NPM
+* MySQL 8+
+* Git
+
+## Clonar o Projeto
+
+```bash
+git clone https://github.com/SEU-USUARIO/medagenda-ao.git
+cd medagenda-ao
+```
+
+## Instalação no Windows
+
+### Instalar dependências PHP
+
+```bash
+composer install
+```
+
+### Instalar dependências Frontend
+
+```bash
+npm install
+```
+
+### Configurar ambiente
+
+```bash
+copy .env.example .env
+```
+
+### Gerar chave
+
+```bash
+php artisan key:generate
+```
+
+### Configurar banco de dados
+
+Editar o ficheiro .env:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=medagenda_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### Executar migrations
+
+```bash
+php artisan migrate
+```
+
+### Executar seeders
+
+```bash
+php artisan db:seed
+```
+
+### Iniciar frontend
+
+```bash
+npm run dev
+```
+
+### Iniciar backend
+
+```bash
+php artisan serve
+```
+
+## Instalação no Ubuntu
+
+### Instalar dependências PHP
+
+```bash
+composer install
+```
+
+### Instalar dependências Frontend
+
+```bash
+npm install
+```
+
+### Configurar ambiente
+
+```bash
+cp .env.example .env
+```
+
+### Gerar chave
+
+```bash
+php artisan key:generate
+```
+
+### Configurar banco de dados
+
+Editar o ficheiro .env.
+
+### Executar migrations
+
+```bash
+php artisan migrate
+```
+
+### Executar seeders
+
+```bash
+php artisan db:seed
+```
+
+### Iniciar frontend
+
+```bash
+npm run dev
+```
+
+### Iniciar backend
+
+```bash
+php artisan serve
+```
+
+## Instalação no macOS
+
+### Instalar dependências PHP
+
+```bash
+composer install
+```
+
+### Instalar dependências Frontend
+
+```bash
+npm install
+```
+
+### Configurar ambiente
+
+```bash
+cp .env.example .env
+```
+
+### Gerar chave
+
+```bash
+php artisan key:generate
+```
+
+### Configurar banco de dados
+
+Editar o ficheiro .env.
+
+### Executar migrations
+
+```bash
+php artisan migrate
+```
+
+### Executar seeders
+
+```bash
+php artisan db:seed
+```
+
+### Iniciar frontend
+
+```bash
+npm run dev
+```
+
+### Iniciar backend
+
+```bash
+php artisan serve
+```
+
+## Estrutura do Projeto
+
+```text
+app/
+database/
+resources/
+routes/
+tests/
+```
+
+## Contribuição
+
+Contribuições são bem-vindas.
+
+1. Faça um Fork.
+2. Crie uma Branch.
+3. Faça Commit das alterações.
+4. Abra um Pull Request.
+
+## Licença
+
+MIT License.
